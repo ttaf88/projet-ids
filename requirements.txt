@@ -1,0 +1,5 @@
+flask
+pandas
+scikit-learn==1.10.0
+joblib
+gunicorn
